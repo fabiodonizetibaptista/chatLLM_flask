@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>ChatGPT com Flask</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            margin: 40px;
+            background: #f4f4f4;
+        }
+
+        textarea{
+            width: 400px;
+            height: 120px;
+        }
+
+        .resposta{
+            margin-top: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h1>Integração Flask + ChatGPT</h1>
+
+    <form method="POST">
+
+        <textarea
+            name="pergunta"
+            placeholder="Digite sua pergunta"
+            required
+        ></textarea>
+
+        <br><br>
+
+        <button type="submit">
+            Enviar
+        </button>
+
+    </form>
+
+    {% if resposta %}
+
+        <div class="resposta">
+            <h3>Resposta:</h3>
+            <p>{{ resposta }}</p>
+        </div>
+
+    {% endif %}
+
+</body>
+</html>
